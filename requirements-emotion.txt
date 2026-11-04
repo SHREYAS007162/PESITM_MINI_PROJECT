@@ -1,0 +1,13 @@
+# Face emotion feature. Install on top of requirements.txt:
+#   pip install -r requirements.txt -r requirements-emotion.txt
+#
+# DeepFace pulls in TensorFlow (large download) and OpenCV. Its emotion model weights are
+# downloaded on first use. Pin exact versions here once a local test has passed.
+deepface
+
+# Camera page (ui/face_emotion_page.py). st.fragment(run_every=...) needs 1.37 or newer.
+streamlit>=1.37
+
+# Live camera mode (ui/live_emotion_view.py). Brings in the av package for video frames.
+# Not verified against a particular release here; pin after a local test.
+streamlit-webrtc
